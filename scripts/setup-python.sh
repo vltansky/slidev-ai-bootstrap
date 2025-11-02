@@ -67,4 +67,3 @@ echo ""
 echo "8. Update .cursor/mcp.json with your paths"
 echo ""
 echo "For detailed instructions, see SETUP.md"
-

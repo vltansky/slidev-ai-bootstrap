@@ -131,4 +131,3 @@ Note: Add your video mappings to the videoMapping object in the script.
 `);
     break;
 }
-

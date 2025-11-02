@@ -48,7 +48,7 @@ npm install -g @slidev/cli
      - Linux: `/usr/bin` or `/usr/local/bin`
 
 2. **Update `.cursor/mcp.json`**:
-   
+
    Replace the placeholders:
    - `<REPLACE_WITH_PATH_TO_SLIDEV_MCP>` → Your absolute path to slidev-mcp
    - `<REPLACE_WITH_NODEJS_PATH>` → Your Node.js installation path
@@ -111,7 +111,7 @@ npm install -g @slidev/cli
    source .venv/bin/activate  # or .venv\Scripts\activate on Windows
    uv run servers/themes/academic/server.py
    ```
-   
+
    If it starts without errors, the server is working!
 
 ## Step 4: Use AI Features in Cursor
@@ -170,4 +170,3 @@ If you need to upgrade, visit [python.org](https://www.python.org/downloads/).
 - Explore different themes in `servers/themes/`
 - Customize MCP tools for your workflow
 - Check out [slidev-mcp documentation](https://github.com/LSTM-Kirigaya/slidev-mcp) for advanced usage
-

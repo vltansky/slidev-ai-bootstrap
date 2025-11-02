@@ -54,4 +54,3 @@ Write-Host ""
 Write-Host "8. Update .cursor/mcp.json with your paths"
 Write-Host ""
 Write-Host "For detailed instructions, see SETUP.md"
-

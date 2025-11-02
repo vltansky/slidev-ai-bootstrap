@@ -35,7 +35,7 @@ AI-Powered Presentation Template
 </div>
 
 <!--
-The last comment block of each slide will be treated as slide notes. It will be visible and editable in Presenter Mode along with the slide. [Read more in the docs](https://sli.dev/guide/syntax.html#notes)
+Welcome slide with navigation hints
 -->
 
 ---
@@ -58,6 +58,10 @@ Slidev is a presentation slides generator and framework powered by Vue.js.
 
 Read more about [**Why Slidev?**](https://sli.dev/guide/why)
 
+<!--
+Slidev makes creating presentations fun and developer-friendly
+-->
+
 ---
 
 # Navigation
@@ -73,6 +77,10 @@ Hover on the bottom-left corner to see the navigation's controls panel, [learn m
 | <kbd>up</kbd> | previous slide |
 | <kbd>down</kbd> | next slide |
 
+<!--
+Navigation controls and keyboard shortcuts
+-->
+
 ---
 
 # AI-Powered Features
@@ -84,13 +92,17 @@ This template includes integration with **slidev-mcp** for AI-powered slide crea
 ### Available AI Features:
 
 - 🤖 Create slides using natural language
-- 📝 Generate content automatically  
+- 📝 Generate content automatically
 - 🎨 Customize themes and layouts
 - ✨ Enhance presentations with AI assistance
 
 <br>
 
 See `SETUP.md` for configuration instructions.
+
+<!--
+AI features available through slidev-mcp integration
+-->
 
 ---
 
@@ -135,14 +147,18 @@ Perfect for title slides
 
 More layouts available - see [layouts documentation](https://sli.dev/builtin/layouts.html)
 
+<!--
+Different layout options available in Slidev
+-->
+
 ---
 
-# Code
+# Code Blocks
 
 Use code snippets and get the highlighting directly!
 
 ```ts {all|2|1-6}
-// filename: foobar.ts
+// filename: example.ts
 interface User {
   id: number
   firstName: string
@@ -164,17 +180,9 @@ function createUser(firstName: string, lastName: string, role: string): User {
 
 [Learn more](https://sli.dev/guide/syntax.html#line-highlighting)
 
-<style>
-.footnotes-sep {
-  @apply mt-20 opacity-10;
-}
-.footnotes {
-  @apply text-sm opacity-75;
-}
-.footnote-backref {
-  display: none;
-}
-</style>
+<!--
+Code highlighting with line numbers and animations
+-->
 
 ---
 
@@ -227,6 +235,253 @@ function createUser(firstName: string, lastName: string, role: string): User {
 
 More components available - see [components documentation](https://sli.dev/builtin/components.html)
 
+<!--
+Various component examples
+-->
+
+---
+
+# Animations
+
+Animations can be controlled with clicks
+
+<div v-click class="mt-4">
+  <p>This appears on click 1</p>
+</div>
+
+<div v-click="2" class="mt-4">
+  <p>This appears on click 2</p>
+</div>
+
+<div v-click="3" class="mt-4">
+  <p>This appears on click 3</p>
+</div>
+
+<v-clicks>
+
+- First item
+- Second item
+- Third item
+- Fourth item
+
+</v-clicks>
+
+<!--
+Animation examples with v-click directive
+-->
+
+---
+
+# Diagrams
+
+Create diagrams with Mermaid
+
+```mermaid
+flowchart LR
+    A[Start] --> B{Decision}
+    B -->|Yes| C[Action 1]
+    B -->|No| D[Action 2]
+    C --> E[End]
+    D --> E
+```
+
+<!--
+Mermaid diagram example
+-->
+
+---
+
+# Math
+
+Inline math: $E = mc^2$
+
+Block math:
+
+$$
+\sum_{i=1}^{n} i = \frac{n(n+1)}{2}
+$$
+
+<!--
+LaTeX math examples
+-->
+
+---
+
+# Images
+
+<div class="flex justify-center">
+  <img src="https://source.unsplash.com/800x600/?nature" alt="Example" class="rounded-lg shadow-lg" />
+</div>
+
+<!--
+Image example - replace with your own images
+-->
+
+---
+
+# Quotes
+
+<Quote author="Slidev Team">
+  Slidev makes creating presentations fun and developer-friendly!
+</Quote>
+
+<!--
+Quote component example
+-->
+
+---
+
+# Two Columns Layout
+
+<div class="grid grid-cols-2 gap-4">
+
+<div>
+
+## Left Column
+
+Content goes here
+
+- Item 1
+- Item 2
+- Item 3
+
+</div>
+
+<div>
+
+## Right Column
+
+More content here
+
+- Point A
+- Point B
+- Point C
+
+</div>
+
+</div>
+
+<!--
+Two column layout example
+-->
+
+---
+
+# Lists
+
+## Unordered List
+
+- First item
+- Second item
+  - Nested item
+  - Another nested item
+- Third item
+
+## Ordered List
+
+1. First step
+2. Second step
+3. Third step
+
+## Task List
+
+- [x] Completed task
+- [ ] Pending task
+- [ ] Another task
+
+<!--
+Different list types
+-->
+
+---
+
+# Tables
+
+| Feature | Slidev | PowerPoint |
+|---------|--------|------------|
+| Markdown | ✅ | ❌ |
+| Code Highlighting | ✅ | ❌ |
+| Developer Friendly | ✅ | ❌ |
+| Version Control | ✅ | ❌ |
+| Custom Components | ✅ | ❌ |
+
+<!--
+Table example comparing features
+-->
+
+---
+
+# Steps
+
+<Steps>
+
+<Step title="Step 1">
+  Install dependencies
+
+  ```bash
+  pnpm install
+  ```
+</Step>
+
+<Step title="Step 2">
+  Start dev server
+
+  ```bash
+  pnpm dev
+  ```
+</Step>
+
+<Step title="Step 3">
+  Edit slides.md and see changes live!
+</Step>
+
+</Steps>
+
+<!--
+Steps component example
+-->
+
+---
+
+# Code Highlighting
+
+Different languages supported:
+
+```javascript
+// JavaScript
+function greet(name) {
+  return `Hello, ${name}!`;
+}
+```
+
+```python
+# Python
+def greet(name):
+    return f"Hello, {name}!"
+```
+
+```rust
+// Rust
+fn greet(name: &str) -> String {
+    format!("Hello, {}!", name)
+}
+```
+
+<!--
+Code highlighting examples
+-->
+
+---
+
+# Notes
+
+Press `N` to toggle presenter mode and see these notes!
+
+<!--
+These are presenter notes. They won't appear in the presentation,
+but you can see them in presenter mode.
+-->
+
 ---
 
 # Learn More
@@ -239,3 +494,10 @@ More components available - see [components documentation](https://sli.dev/built
 
 Get started by editing `slides.md`
 
+<div class="mt-8 text-center">
+  <p class="text-sm opacity-50">Happy presenting! 🎉</p>
+</div>
+
+<!--
+End of presentation
+-->

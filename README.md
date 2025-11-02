@@ -209,4 +209,3 @@ MIT
 **Template Sources**:
 - [slidev-mcp](https://github.com/LSTM-Kirigaya/slidev-mcp) - AI integration
 - Original project structure and best practices
-
