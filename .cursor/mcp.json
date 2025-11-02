@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "slidev-mcp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "<REPLACE_WITH_PATH_TO_SLIDEV_MCP>",
+        "run",
+        "servers/themes/academic/server.py"
+      ],
+      "env": {
+        "PATH": "<REPLACE_WITH_NODEJS_PATH>;${PATH}"
+      },
+      "description": "AI-powered Slidev slide creation tool"
+    }
+  }
+}
+
